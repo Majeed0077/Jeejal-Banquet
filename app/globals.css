@@ -1,0 +1,108 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-ivory: #FBF7F2;
+  --color-maroon: #6B1D2A;
+  --color-gold: #D6B36A;
+  --color-ink: #1F1F1F;
+}
+
+* {
+  scroll-margin-top: 100px;
+}
+
+html {
+  background-color: var(--color-ivory);
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body {
+  background-color: var(--color-ivory);
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  color: var(--color-maroon);
+}
+
+p,
+li,
+input,
+button {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+}
+
+.section-padding {
+  @apply px-4 sm:px-6 lg:px-8;
+}
+
+.container-wide {
+  width: min(95vw, 100rem);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ajrak-strip {
+  background-image: url('/patterns/ajrak.svg');
+  background-size: 200px 32px;
+  background-repeat: repeat-x;
+}
+
+.ajrak-strip-tight {
+  background-image: url('/patterns/ajrak.svg');
+  background-size: 120px 32px;
+  background-repeat: repeat-x;
+}
+
+.watermark {
+  background-image: url('/patterns/ajrak.svg');
+  background-size: 220px 220px;
+  background-repeat: no-repeat;
+  opacity: 0.05;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+}
+
+.section-title {
+  @apply font-display text-2xl text-maroon sm:text-3xl;
+}
+
+.section-divider {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-divider::before,
+.section-divider::after {
+  content: "";
+  display: inline-block;
+  width: 32px;
+  height: 1px;
+  background: rgba(214, 179, 106, 0.6);
+}
+
+.section-divider .diamond {
+  width: 8px;
+  height: 8px;
+  background: var(--color-gold);
+  transform: rotate(45deg);
+}
+
+.logo-script {
+  font-family: "Playfair Display", "Georgia", "Times New Roman", cursive;
+  font-style: italic;
+  letter-spacing: 0.4px;
+}

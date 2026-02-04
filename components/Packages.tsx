@@ -34,7 +34,7 @@ export default function Packages() {
               key={item.name}
               className="relative flex h-full flex-col overflow-hidden rounded-xl border border-maroon/20 bg-ivory/70 shadow-card"
             >
-              <div className="ajrak-strip h-[34px]" aria-hidden="true" />
+              <div className="ajrak-strip-png h-[34px]" aria-hidden="true" />
               
               <div className="flex h-full flex-col px-6 pb-6 pt-5 text-center">
                 <h3 className="font-display text-xl text-maroon">{item.name}</h3>

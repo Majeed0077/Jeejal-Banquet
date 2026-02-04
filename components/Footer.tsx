@@ -2,7 +2,7 @@
   return (
     <footer className="mt-8 md:mt-12">
       <div className="static">
-        <div className="ajrak-strip h-7 w-full" aria-hidden="true" />
+        <div className="ajrak-strip-png h-7 w-full" aria-hidden="true" />
         <div className="bg-maroon py-6">
           <div className="mx-auto flex max-w-md items-center justify-center gap-8">
             <a

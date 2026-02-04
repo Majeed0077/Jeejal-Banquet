@@ -1,7 +1,7 @@
 ﻿export default function Header() {
   return (
     <header className="sticky top-0 z-50">
-      <div className="ajrak-strip-tight h-[32px] w-full" aria-hidden="true" />
+      <div className="ajrak-strip-png h-[32px] w-full" aria-hidden="true" />
       <div className="relative h-[56px] bg-ivory">
         <div className="container-wide flex h-full items-center justify-between px-6">
           <nav className="hidden items-center gap-6 text-sm font-semibold text-maroon md:flex" aria-label="Primary">

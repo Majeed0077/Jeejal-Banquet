@@ -12,7 +12,6 @@ export default function Hero() {
         <div className="relative h-[240px] overflow-hidden rounded-2xl border border-maroon/15 shadow-soft md:h-[360px]">
           <HeroCorner className="absolute left-3 top-3 hidden w-[180px] drop-shadow-sm md:block" />
           <HeroCornerRight className="absolute right-3 top-3 hidden w-[180px] drop-shadow-sm md:block" />
-
           <Image
             src="/images/hero.png"
             alt="Jeejal Hall interior"

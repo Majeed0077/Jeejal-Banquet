@@ -14,7 +14,7 @@ export default function HomePage() {
       {/* ===== Watermark Pair 1 (Gallery/Packages area) ===== */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-[-340px] top-[400px] h-[680px] w-[680px] opacity-[0.55] z-0"
+        className="pointer-events-none absolute left-[-340px] top-[400px] h-[680px] w-[680px] opacity-[0.55] z-0 watermark-rotate"
         style={{
           backgroundImage: "url(/patterns/ajrak-watermark-circle.svg)",
           backgroundRepeat: "no-repeat",
@@ -24,7 +24,7 @@ export default function HomePage() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-[-340px] top-[400px] h-[680px] w-[680px] opacity-[0.55] z-0"
+        className="pointer-events-none absolute right-[-340px] top-[400px] h-[680px] w-[680px] opacity-[0.55] z-0 watermark-rotate"
         style={{
           backgroundImage: "url(/patterns/ajrak-watermark-circle.svg)",
           backgroundRepeat: "no-repeat",
@@ -36,7 +36,7 @@ export default function HomePage() {
       {/* ===== Watermark Pair 2 (Get in Touch area) ===== */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-[-340px] top-[1500px] h-[680px] w-[680px] opacity-[0.55] z-0"
+        className="pointer-events-none absolute left-[-340px] top-[1500px] h-[680px] w-[680px] opacity-[0.55] z-0 watermark-rotate"
         style={{
           backgroundImage: "url(/patterns/ajrak-watermark-circle.svg)",
           backgroundRepeat: "no-repeat",
@@ -46,14 +46,12 @@ export default function HomePage() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-[-340px] top-[1500px] h-[680px] w-[680px] opacity-[0.55] z-0"
+        className="pointer-events-none absolute right-[-340px] top-[1500px] h-[680px] w-[680px] opacity-[0.55] z-0 watermark-rotate"
         style={{
           backgroundImage: "url(/patterns/ajrak-watermark-circle.svg)",
           backgroundRepeat: "no-repeat",
           backgroundSize: "contain",
           backgroundPosition: "center",
-
-          
         }}
       />
 

@@ -63,6 +63,13 @@ button {
   background-repeat: repeat-x;
 }
 
+.ajrak-strip-png {
+  background-image: url('/patterns/ajrak.png');
+  background-size: auto 85px;
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
 .watermark {
   background-image: url('/patterns/ajrak.svg');
   background-size: 220px 220px;
@@ -105,4 +112,24 @@ button {
   font-family: "Playfair Display", "Georgia", "Times New Roman", cursive;
   font-style: italic;
   letter-spacing: 0.4px;
+}
+
+@keyframes slow-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.watermark-rotate {
+  animation: slow-rotate 120s linear infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .watermark-rotate {
+    animation: none;
+  }
 }
